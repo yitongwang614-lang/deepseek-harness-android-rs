@@ -1,6 +1,6 @@
 # DSH RS
 
-DSH RS 是 DeepSeek Harness Android 的 Rust 内核重构版：把原版 App 的 Node.js 内核全量用 Rust 重写，前端界面与 JS 插件生态原样保留。设计目标只有一个：**流畅、稳定、丝滑无顿挫**。
+DSH RS 是 DeepSeek Harness Android 的 Rust 内核重构版：把原版 App 的 Node.js 内核全量用 Rust 重写，前端界面与 JS 插件生态原样保留。设计目标：**极致流畅体验，丝滑的界面交互，不掉帧，无顿挫，瞬秒级响应速度**。
 
 本仓库仅发布 App 安装包，不发布源码。
 
