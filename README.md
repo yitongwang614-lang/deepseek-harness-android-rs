@@ -105,10 +105,10 @@ Node 插件宿主（cordis 生态与用户 JS 插件，空闲自停）
 
 | 层 | 来源 | 许可 | 权利归属 |
 |---|---|---|---|
-| 安卓壳骨架 | woaiys3/deepseek-harness-android-app | MIT（Copyright (c) 2026 woaiys3） | 原作者，声明随仓库、随包保留 |
-| 安卓移植增强版（原项目） | guzhou079-arch/deepseek-harness-android | MIT（Copyright (c) 2026 zhou-gu24），全文见 [`LICENSE`](LICENSE) | 原作者，声明随仓库、随包保留 |
-| 引擎内核 @deepseek-ai/dsh | DeepSeek | MIT（Copyright (c) 2026 DeepSeek） | DeepSeek，本项目不主张任何权利 |
-| 虚拟屏 vscreen | Operit（AAswordman）shower 模块 | LGPL-3.0 | **已剔除，不随包分发**（见下） |
+| 安卓壳骨架 | [woaiys3/deepseek-harness-android-app](https://github.com/woaiys3/deepseek-harness-android-app) | MIT（Copyright (c) 2026 woaiys3） | 原作者，声明随仓库、随包保留 |
+| 安卓移植增强版（原项目） | [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) | MIT（Copyright (c) 2026 zhou-gu24），全文见 [`LICENSE`](LICENSE) | 原作者，声明随仓库、随包保留 |
+| 引擎内核 @deepseek-ai/dsh | [DeepSeek（deepseek-ai/deepseek-harness）](https://github.com/deepseek-ai/deepseek-harness) | MIT（Copyright (c) 2026 DeepSeek） | DeepSeek，本项目不主张任何权利 |
+| 虚拟屏 vscreen | [Operit（AAswordman）](https://github.com/AAswordman/Operit) shower 模块 | LGPL-3.0 | **已剔除，不随包分发**（见下） |
 | **DSH RS Rust 引擎** | **本项目原生重构（约 4.2 万行 Rust 代码）** | **本项目原创作品，未开源** | **版权归 Pablo／本项目所有** |
 
 **Rust 引擎版权归我们自己。** DSH RS 的 Rust 引擎是本项目独立原生重构的原创代码，版权归 Pablo／本项目所有，未随本仓库开源，仅以 App 安装包形式分发；未经许可，不得复制、反编译后提取或再分发其中的原创代码。上游各部分的 MIT 许可只覆盖其各自的代码，**不覆盖 Rust 引擎的原创代码**；本仓库的 [`LICENSE`](LICENSE) 是上游原项目的 MIT 全文，按其要求保留，不构成对 Rust 引擎代码的开源授权。

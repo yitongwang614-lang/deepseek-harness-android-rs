@@ -20,7 +20,7 @@ DSH RS 是 [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou07
 |---|---|
 | 原项目 | **deepseek-harness-android** — 作者 [guzhou079-arch](https://github.com/guzhou079-arch)，仓库 <https://github.com/guzhou079-arch/deepseek-harness-android>，**MIT License**，Copyright (c) 2026 zhou-gu24，许可全文见 [`LICENSE`](LICENSE) |
 | 安卓壳骨架 | **deepseek-harness-android-app** — 作者 [woaiys3](https://github.com/woaiys3)，仓库 <https://github.com/woaiys3/deepseek-harness-android-app>，**MIT License**，Copyright (c) 2026 woaiys3（上游项目在其 WebView + Service 结构、payload 打包、权限引导之上适配增强，旧骨架的 MIT 归属与许可声明继续保留） |
-| 引擎内核 | **@deepseek-ai/dsh**（DeepSeek Harness）— 版权归 **DeepSeek**，MIT License，Copyright (c) 2026 DeepSeek；包内含其构建产物，本项目不对其主张任何权利 |
+| 引擎内核 | **@deepseek-ai/dsh**（DeepSeek Harness）— 仓库 <https://github.com/deepseek-ai/deepseek-harness>，版权归 **DeepSeek**，MIT License，Copyright (c) 2026 DeepSeek；包内含其构建产物，本项目不对其主张任何权利 |
 
 ## 2. 虚拟屏（vscreen）— LGPL-3.0 部分已剔除声明
 
@@ -146,9 +146,9 @@ LICENSE/NOTICE 文件为准。
 | 范围 | 许可证 |
 |---|---|
 | 原项目 deepseek-harness-android | **MIT**（Copyright (c) 2026 zhou-gu24，见 [`LICENSE`](LICENSE)） |
-| 安卓壳骨架 deepseek-harness-android-app | **MIT**（Copyright (c) 2026 woaiys3） |
-| 引擎内核 @deepseek-ai/dsh | **MIT**（Copyright (c) 2026 DeepSeek） |
-| 虚拟屏 vscreen（源自 Operit） | **LGPL-3.0 —— 已剔除，不随包分发** |
+| 安卓壳骨架 [deepseek-harness-android-app](https://github.com/woaiys3/deepseek-harness-android-app) | **MIT**（Copyright (c) 2026 woaiys3） |
+| 引擎内核 [@deepseek-ai/dsh](https://github.com/deepseek-ai/deepseek-harness) | **MIT**（Copyright (c) 2026 DeepSeek） |
+| 虚拟屏 vscreen（源自 [Operit](https://github.com/AAswordman/Operit)） | **LGPL-3.0 —— 已剔除，不随包分发** |
 | Shizuku | **Apache-2.0** |
 | sherpa-onnx / Kotlin 标准库 | **Apache-2.0**；ONNX Runtime **MIT** |
 | Lucide 规格图标 | **ISC** |
