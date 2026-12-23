@@ -97,10 +97,11 @@ Node 插件宿主（cordis 生态与用户 JS 插件，空闲自停）
 - 系统要求：Android 8.0+（minSdk 26），arm64-v8a
 - 可与原版同机共存，互不干扰
 
-## 版权与下架申明
+## 版权与许可声明
 
-本项目是 [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) 的非官方 Rust 重构衍生版。原项目及其名称、代码与相关权利归原作者所有，本仓库不主张对原项目的任何权利。
+本项目是 [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) 的**非官方 Rust 重构衍生版**（二创），与 DeepSeek 官方无关。原作者已在 [Issue #21](https://github.com/guzhou079-arch/deepseek-harness-android/issues/21) 确认可以二开，本仓库按作者给出的边界执行：
 
-如原作者认为本仓库的发布侵犯其权利，或不希望本 App 被分发，原作者有权要求下架。收到下架要求后，本仓库维护者将立即删除本仓库及全部安装包，无需争议。
-
-本 App 与 DeepSeek 官方无关。
+- 原项目为 MIT 许可，版权声明与许可文本随仓库、随包保留，见 [`LICENSE`](LICENSE)（Copyright (c) 2026 zhou-gu24）；
+- **LGPL-3.0 部分（虚拟屏 vscreen，源自 Operit）已剔除，不随包分发**；已发布的 0.3.0-a42 包内不含虚拟屏服务端代码，后续版本同样剔除后再发布；
+- 其他第三方组件按各自协议保留声明，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)；
+- 本项目继续明确标注为非官方衍生版，原项目及其名称、代码与相关权利归原作者所有，本仓库不主张对原项目的任何权利。
