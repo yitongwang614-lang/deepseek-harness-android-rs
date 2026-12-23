@@ -99,9 +99,26 @@ Node 插件宿主（cordis 生态与用户 JS 插件，空闲自停）
 
 ## 版权与许可声明
 
-本项目是 [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) 的**非官方 Rust 重构衍生版**（二创），与 DeepSeek 官方无关。原作者已在 [Issue #21](https://github.com/guzhou079-arch/deepseek-harness-android/issues/21) 确认可以二开，本仓库按作者给出的边界执行：
+本项目是 [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) 的**非官方 Rust 重构衍生版**（二创），与 DeepSeek 官方无关。原作者已在 [Issue #21](https://github.com/guzhou079-arch/deepseek-harness-android/issues/21) 确认可以二开，本仓库按作者给出的边界执行。
 
-- 原项目为 MIT 许可，版权声明与许可文本随仓库、随包保留，见 [`LICENSE`](LICENSE)（Copyright (c) 2026 zhou-gu24）；
+### 来源链与权利边界
+
+| 层 | 来源 | 许可 | 权利归属 |
+|---|---|---|---|
+| 安卓壳骨架 | woaiys3/deepseek-harness-android-app | MIT（Copyright (c) 2026 woaiys3） | 原作者，声明随仓库、随包保留 |
+| 安卓移植增强版（原项目） | guzhou079-arch/deepseek-harness-android | MIT（Copyright (c) 2026 zhou-gu24），全文见 [`LICENSE`](LICENSE) | 原作者，声明随仓库、随包保留 |
+| 引擎内核 @deepseek-ai/dsh | DeepSeek | MIT（Copyright (c) 2026 DeepSeek） | DeepSeek，本项目不主张任何权利 |
+| 虚拟屏 vscreen | Operit（AAswordman）shower 模块 | LGPL-3.0 | **已剔除，不随包分发**（见下） |
+| **DSH RS Rust 引擎** | **本项目原生重构（约 4.2 万行 Rust 代码）** | **本项目原创作品，未开源** | **版权归 Pablo／本项目所有** |
+
+**Rust 引擎版权归我们自己。** DSH RS 的 Rust 引擎是本项目独立原生重构的原创代码，版权归 Pablo／本项目所有，未随本仓库开源，仅以 App 安装包形式分发；未经许可，不得复制、反编译后提取或再分发其中的原创代码。上游各部分的 MIT 许可只覆盖其各自的代码，**不覆盖 Rust 引擎的原创代码**；本仓库的 [`LICENSE`](LICENSE) 是上游原项目的 MIT 全文，按其要求保留，不构成对 Rust 引擎代码的开源授权。
+
 - **LGPL-3.0 部分（虚拟屏 vscreen，源自 Operit）已剔除，不随包分发**；已发布的 0.3.0-a42 包内不含虚拟屏服务端代码，后续版本同样剔除后再发布；
-- 其他第三方组件按各自协议保留声明，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)；
+- 其他第三方组件（Shizuku、Node 运行时、npm 依赖、Rust 第三方 crate、社区插件、LSP 语言服务等）按各自协议保留声明，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)；
 - 本项目继续明确标注为非官方衍生版，原项目及其名称、代码与相关权利归原作者所有，本仓库不主张对原项目的任何权利。
+
+### 免责
+
+- 使用本包产生的任何后果由使用者自行承担；
+- 本包不修改、不绕过任何付费机制；
+- 如对合规性有疑问、或发现归属遗漏，欢迎提 Issue 讨论。
